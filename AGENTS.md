@@ -12,7 +12,7 @@ All project deliverables must be Markdown (`.md`) documents.
 
 All project changes and deliverables must be contained under `artifacts/`. Each specialist-role must create its artifacts using this directory template:
 
-`artifacts/{epic-slug}/{role-name}/`
+`artifacts/{epic-slug}-{epic-id}/{role-name}/`
 
 Replace `{epic-slug}` with the parent Epic's slug and `{role-name}` with the assigned specialist-role name.
 
