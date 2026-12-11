@@ -1,0 +1,37 @@
+# Project-specific NTM configuration
+# Overrides global settings for this project
+
+[project]
+name = "StarfleetRecon"
+created = "2026-12-11T15:10:53Z"
+
+[integrations]
+agent_mail = true
+beads = true
+cass = true
+cm = true
+
+agent_mail_project_key = "/data/projects/StarfleetRecon"
+agent_mail_registered = true
+agent_mail_registered_at = "2026-12-11T15:10:53Z"
+[defaults]
+# Project-level spawn defaults. Use these instead of [agents], because
+# project configs intentionally do not override agent command templates.
+# agents = { cc = 2, cod = 1 }
+
+[assign]
+# Additional approval labels for this repository. These extend the user's
+# global and NTM built-in gates; project config cannot remove a gate.
+# operator_gated_labels = ["security-review", "legal-approval"]
+# Send beads with these labels only to panes of the listed agent types.
+# label_agent_types = { "fam:neon" = ["agy"], "fam:sol" = ["cc", "cod"] }
+
+[palette]
+# file = "palette.md"  # Relative to .ntm/
+
+[palette_state]
+# pinned = ["build", "test"]
+# favorites = ["build"]
+
+[templates]
+# dir = "templates"    # Relative to .ntm/
